@@ -1,7 +1,7 @@
 **The Analyzing and Visualizing Regional Sales Performance project focuses on transforming raw sales data into meaningful business insights using Microsoft Excel. 
+
 The project involves data cleaning, preprocessing, analysis, visualization, and dashboard creation to evaluate the sales performance of ABC Electronics across 
-different regions and product categories. Various Excel functions such as SUM(), AVERAGE(), IF(), VLOOKUP(), and Pivot Tables were used to perform calculations 
-and summarize sales data efficiently.
+different regions and product categories. Various Excel functions such as SUM(), AVERAGE(), IF(), VLOOKUP(), and Pivot Tables were used to perform calculations and summarize sales data efficiently.
 Interactive charts, slicers, KPI cards, and dashboards were developed to visualize important business metrics including Total Sales, Total Profit, 
 Best Region, and Best Product Category. The project also includes Regression Analysis to understand the relationship between Discount (%) and Sales Amount. 
 Through this analysis, the project identifies sales trends, profitability patterns, and business opportunities that can support better decision-making. Overall, 
